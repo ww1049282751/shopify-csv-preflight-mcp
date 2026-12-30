@@ -4,6 +4,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20Runtime-059669)](#security-and-privacy)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ww1049282751-shopify-csv-preflight-mcp-ddbbf3df/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ww1049282751-shopify-csv-preflight-mcp-ddbbf3df)
+
 
 Zero-dependency local **Model Context Protocol (MCP)** server (`stdio` JSON-RPC 2.0) for **Shopify & WooCommerce product CSV preflight auditing**—catching Excel scientific-notation barcodes (`1.23E+11`), stripped leading zeros, European comma-decimal 100x price inflation (`19,99` → `$1,999`), UTF-8 BOM header corruption, European semicolon delimiters, mojibake encoding glitches, and missing `Handle` / `Title` / `Option1` fields before they wreck your live catalog.
 
