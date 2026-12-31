@@ -94,11 +94,11 @@ Read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true
 
 ---
 
-## Free Browser CSV Preflight Tool
+## Free Browser CSV Preflight & Pro Batch Sync Tool
 
-Prefer dragging and dropping supplier CSVs visually in the browser with instant one-click repair previews (zero upload)?
+Prefer dragging and dropping supplier CSVs visually in the browser with instant one-click repair previews or full-catalog Pro sync (zero upload)?
 
-- **RowLatch Free Shopify & WooCommerce CSV Check**: https://rowlatch.crisplo.com/free-csv-check
+- **RowLatch Free Shopify & WooCommerce CSV Check** (browser-local, zero upload; optional Pro bulk sync): https://rowlatch.crisplo.com/free-csv-check
 
 ---
 

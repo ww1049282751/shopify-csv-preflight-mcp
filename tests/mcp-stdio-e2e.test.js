@@ -90,6 +90,7 @@ test('shopify-csv-preflight-mcp E2E: catches BOM, scientific barcodes, stripped 
         assert.ok(codes.has('DUPLICATE_SKU'));
         assert.ok(codes.has('ENCODING_MOJIBAKE_DETECTED'));
         assert.equal(report.metadata.webToolUrl, 'https://rowlatch.crisplo.com/free-csv-check');
+        assert.match(report.metadata.companionNote, /free-csv-check/);
 
         // 2. Clean valid Shopify CSV passes with 100 score
         const cleanCsv = 'Handle,Title,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Barcode,Image Src,Published\n'
@@ -150,5 +151,5 @@ test('shopify-csv-preflight-mcp protocol hardening: oversized frame recovery & -
         proc.stdout.on('data', (d) => { s += d.toString('utf8'); });
         proc.once('exit', (code) => (code === 0 ? resolve(s.trim()) : reject(new Error(`exit ${code}`))));
     });
-    assert.equal(ver, '1.0.0');
+    assert.equal(ver, '1.0.1');
 });

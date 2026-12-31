@@ -1,7 +1,7 @@
 {
   "name": "@crisplo/shopify-csv-preflight-mcp",
   "mcpName": "com.crisplo/shopify-csv-preflight-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Zero-dependency local MCP server (stdio JSON-RPC 2.0) for Shopify & WooCommerce product CSV preflight auditing: scientific-notation barcodes, stripped leading zeros, European comma prices, UTF-8 BOM, and Handle/Option checks.",
   "publishConfig": {

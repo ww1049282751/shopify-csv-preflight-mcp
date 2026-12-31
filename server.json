@@ -3,7 +3,7 @@
   "name": "com.crisplo/shopify-csv-preflight-mcp",
   "title": "Crisplo Shopify & WooCommerce CSV Preflight MCP",
   "description": "Local zero-dependency Shopify/WooCommerce CSV preflight auditor catching Excel barcode & price bugs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://rowlatch.crisplo.com/free-csv-check",
   "repository": {
     "url": "https://github.com/ww1049282751/shopify-csv-preflight-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@crisplo/shopify-csv-preflight-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

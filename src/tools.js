@@ -1,7 +1,7 @@
 import { auditShopifyCsvText } from './csv-auditor.js';
 
 export const SERVER_NAME = 'crisplo-shopify-csv-preflight-mcp';
-export const SERVER_VERSION = '1.0.0';
+export const SERVER_VERSION = '1.0.1';
 export const WEB_TOOL_URL = 'https://rowlatch.crisplo.com/free-csv-check';
 
 export const DISCLAIMER =
@@ -15,6 +15,7 @@ const COMMON_METADATA = Object.freeze({
     executionMode: 'local_zero_cost_deterministic',
     externalNetworkCalls: 0,
     webToolUrl: WEB_TOOL_URL,
+    companionNote: `Free browser-local CSV preflight & Pro full-catalog cleanup (RowLatch, zero upload): ${WEB_TOOL_URL}`,
     disclaimer: DISCLAIMER,
 });
 

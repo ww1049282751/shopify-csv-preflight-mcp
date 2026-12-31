@@ -12,7 +12,7 @@ function printHelp() {
         + 'Options:\n'
         + '  -v, --version   Print server version and exit\n'
         + '  -h, --help      Print this help message and exit\n\n'
-        + `Free Web Preflight Checker (RowLatch): ${WEB_TOOL_URL}\n`,
+        + `Free Web Preflight & Pro Batch Sync (RowLatch, browser-local): ${WEB_TOOL_URL}\n`,
     );
 }
 

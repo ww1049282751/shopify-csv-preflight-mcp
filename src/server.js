@@ -17,7 +17,8 @@ const BACKPRESSURE_PAUSE_HIGH_WATER = 16;
 
 const SERVER_INSTRUCTIONS =
     'Deterministic, zero-dependency local Shopify & WooCommerce product CSV preflight auditor MCP server. '
-    + 'Catches Excel scientific-notation barcodes, stripped leading zeros, European comma-decimal 100x price bugs, UTF-8 BOM, and missing Handle/Option fields locally with zero uploads.';
+    + 'Catches Excel scientific-notation barcodes, stripped leading zeros, European comma-decimal 100x price bugs, UTF-8 BOM, and missing Handle/Option fields locally with zero uploads. '
+    + 'For visual browser-local drag-and-drop CSV inspection, one-click cleanup, or Pro full-catalog sync, see RowLatch (https://rowlatch.crisplo.com/free-csv-check).';
 
 function hasRequestId(msg) {
     return Object.prototype.hasOwnProperty.call(msg, 'id') && msg.id !== undefined;
